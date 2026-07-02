@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hotels</title>
+
+<link rel="stylesheet" href="css/planner.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🏨 Hotel Booking</h1>
+
+<a href="dashboard.html">Dashboard</a>
+
+</header>
+
+<div class="container">
+
+<h2>Find Your Hotel</h2>
+
+<label>Select City</label>
+
+<select id="city">
+
+<option value="">Choose City</option>
+
+<option value="Goa">Goa</option>
+
+<option value="Ooty">Ooty</option>
+
+<option value="Kodaikanal">Kodaikanal</option>
+
+<option value="Madurai">Madurai</option>
+
+<option value="Manali">Manali</option>
+
+</select>
+
+<label>Maximum Budget (₹)</label>
+
+<input type="number" id="price">
+
+<button onclick="searchHotels()">
+
+Search Hotels
+
+</button>
+
+<div id="hotelList"></div>
+
+</div>
+
+<script src="js/hotels.js"></script>
+
+</body>
+
+</html>

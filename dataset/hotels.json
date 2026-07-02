@@ -1,0 +1,49 @@
+[
+{
+"name":"Sea View Resort",
+"city":"Goa",
+"price":2500,
+"rating":4.8,
+"image":"https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600"
+},
+
+{
+"name":"Beach Paradise",
+"city":"Goa",
+"price":1800,
+"rating":4.4,
+"image":"https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600"
+},
+
+{
+"name":"Green Valley",
+"city":"Ooty",
+"price":1200,
+"rating":4.5,
+"image":"https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600"
+},
+
+{
+"name":"Hill Palace",
+"city":"Kodaikanal",
+"price":1700,
+"rating":4.6,
+"image":"https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=600"
+},
+
+{
+"name":"Temple Residency",
+"city":"Madurai",
+"price":1000,
+"rating":4.2,
+"image":"https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=600"
+},
+
+{
+"name":"Snow Resort",
+"city":"Manali",
+"price":3500,
+"rating":4.9,
+"image":"https://images.unsplash.com/photo-1444201983204-c43cbd584d93?w=600"
+}
+]

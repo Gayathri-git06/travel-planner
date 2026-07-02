@@ -1,0 +1,61 @@
+[
+{
+"id":1,
+"place":"Goa",
+"type":"Beach",
+"budget":"Medium",
+"days":4,
+"hotel":"Sea View Resort",
+"cost":15000
+},
+
+{
+"id":2,
+"place":"Ooty",
+"type":"Hill Station",
+"budget":"Low",
+"days":3,
+"hotel":"Green Valley Hotel",
+"cost":8000
+},
+
+{
+"id":3,
+"place":"Kodaikanal",
+"type":"Hill Station",
+"budget":"Medium",
+"days":3,
+"hotel":"Hill Palace",
+"cost":12000
+},
+
+{
+"id":4,
+"place":"Madurai",
+"type":"Temple",
+"budget":"Low",
+"days":2,
+"hotel":"Temple Residency",
+"cost":6000
+},
+
+{
+"id":5,
+"place":"Kanyakumari",
+"type":"Beach",
+"budget":"Low",
+"days":2,
+"hotel":"Ocean Inn",
+"cost":7000
+},
+
+{
+"id":6,
+"place":"Manali",
+"type":"Hill Station",
+"budget":"High",
+"days":5,
+"hotel":"Snow Resort",
+"cost":28000
+}
+]

@@ -1,0 +1,65 @@
+[
+{
+"city":"Goa",
+"type":"Bus",
+"operator":"Parveen Travels",
+"price":1200,
+"seats":25
+},
+
+{
+"city":"Goa",
+"type":"Flight",
+"operator":"IndiGo",
+"price":4800,
+"seats":18
+},
+
+{
+"city":"Ooty",
+"type":"Bus",
+"operator":"TNSTC",
+"price":650,
+"seats":30
+},
+
+{
+"city":"Ooty",
+"type":"Cab",
+"operator":"Fast Cabs",
+"price":2500,
+"seats":4
+},
+
+{
+"city":"Kodaikanal",
+"type":"Train",
+"operator":"Southern Railway",
+"price":900,
+"seats":60
+},
+
+{
+"city":"Madurai",
+"type":"Bus",
+"operator":"SETC",
+"price":450,
+"seats":40
+},
+
+{
+"city":"Manali",
+"type":"Flight",
+"operator":"Air India",
+"price":7200,
+"seats":12
+},
+
+{
+"city":"Manali",
+"type":"Cab",
+"operator":"Mountain Taxi",
+"price":3500,
+"seats":4
+}
+]

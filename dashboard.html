@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🌍 Travel Planner Dashboard</h1>
+
+<button onclick="logout()">Logout</button>
+
+</header>
+
+<div class="welcome">
+
+<h2 id="welcome"></h2>
+
+<p>
+
+Welcome to your personal travel planner.
+
+Choose your next destination and start planning.
+
+</p>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>🗺 Plan Trip</h3>
+
+<a href="planner.html">Open</a>
+
+</div>
+
+<div class="card">
+
+<h3>💰 Budget Calculator</h3>
+
+<a href="budget.html">Open</a>
+
+</div>
+
+<div class="card">
+
+<h3>🏨 Hotels</h3>
+
+<a href="hotels.html">Open</a>
+
+</div>
+
+</div>
+
+<script>
+
+let user=JSON.parse(localStorage.getItem("travelUser"));
+
+document.getElementById("welcome").innerHTML="Hello "+user.name;
+
+function logout(){
+
+localStorage.removeItem("loggedIn");
+
+window.location="login.html";
+
+}
+
+</script>
+
+</body>
+
+</html>
